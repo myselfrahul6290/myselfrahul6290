@@ -1,3 +1,5 @@
+<img src="./header.svg" alt="Rahul Shaw, Full Stack Developer" width="100%">
+
 # Hi, I'm Rahul Shaw 👋
 
 **Full Stack Developer** in Kolkata, India, with nearly 2.5 years of experience in Node.js, React, Next.js, GraphQL and PostgreSQL.
