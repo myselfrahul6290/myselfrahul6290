@@ -1,22 +1,31 @@
-### Hi there 👋
+# Hi, I'm Rahul Shaw 👋
 
-<!--
-**myselfrahul6290/myselfrahul6290** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer** in Kolkata, India, with nearly 2.5 years of experience in Node.js, React, Next.js, GraphQL and PostgreSQL.
 
-Here are some ideas to get you started:
+[Portfolio](https://www.iamrahulshaw.in/) · [LinkedIn](https://www.linkedin.com/in/rahulshaw1002/) · [Email](mailto:myselfrahul6290@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
 
-<h4> Hi there , I am Rahul Shaw 👋 <h4>
+At **Nrxen**, I build and maintain products that organisations use:
 
-- 💬 Ask me about <strong> python, c++,javascript </strong>
-- 📫 How to reach me:<a href="https://www.linkedin.com/in/rahulshaw1002/" target="blank"> Rahul shaw</a>
+- **NxAI Sense**: AI CCTV monitoring that turns camera feeds into live alerts
+- **HMIS**: a housekeeping management system for railway workshops
+- **Nxlens**: a field evidence and service verification platform, built on my own from database to deployment
 
+The code for these is private, but you can explore my own projects below.
+
+## Personal projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [AirLink](https://github.com/myselfrahul6290/AirLink) ([live](https://p2p.iamrahulshaw.in/)) | Sends files directly from one browser to another, with no cloud storage | React, WebRTC, Node.js, Express, WebSockets |
+| [DoctorBot](https://github.com/myselfrahul6290/doctorBot) | A health chat that searches a medical knowledge base before it answers (a learning project, not medical advice) | Python, FAISS, LLM |
+| [Excuse Generator](https://github.com/myselfrahul6290/excuse-generator-app) | An AI mobile app that responds to the user's situation | Flutter, Node.js, Genkit, Gemini |
+| [E-Commerce App](https://github.com/myselfrahul6290/ecomerce-app) | A cross-platform shopping app with real-time data sync | React Native, Expo, Hasura, GraphQL |
+
+## Tech stack
+
+- **Languages:** TypeScript, JavaScript, PHP, Python
+- **Backend:** Node.js, Express, GraphQL, Hasura, Laravel, WebSockets
+- **Frontend:** React, Next.js, Redux, Zustand, Tailwind CSS
+- **Data and tools:** PostgreSQL, MySQL, Docker, Linux, Git
