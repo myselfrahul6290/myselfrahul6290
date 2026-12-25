@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Rahul Shaw, Full Stack Developer. A signal travels from camera to AI model to API to alert.">
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.n{font-size:68px;font-weight:700;fill:#f3f6f3}
+.r{font-size:29px;font-weight:600;fill:#f0a63c;opacity:0;animation:c 12s infinite}
+.r2{animation-delay:4s}.r3{animation-delay:8s}
+@keyframes c{0%{opacity:0;transform:translateY(12px)}4%,29%{opacity:1;transform:none}33%,100%{opacity:0;transform:translateY(-12px)}}
+.l{stroke:#3c6159;stroke-width:3;stroke-dasharray:4 9;stroke-linecap:round;animation:d 1.3s linear infinite}
+@keyframes d{to{stroke-dashoffset:-13}}
+.b{fill:#19362f;stroke:#4f8073;stroke-width:3;animation:g 4s infinite}
+.b2{animation-delay:1s}.b3{animation-delay:2s}.b4{animation-delay:3s}
+@keyframes g{0%,22%,100%{stroke:#4f8073;fill:#19362f}8%{stroke:#f0a63c;fill:#4a3512}}
+.t{font-size:22px;font-weight:600;fill:#cfe0da;text-anchor:middle}
+.i{fill:none;stroke:#f3f6f3;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.u{transform-origin:64px 0;transform:scaleX(0);animation:u 1s .3s ease-out forwards}
+@keyframes u{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}.u{transform:none}}
+</style>
+<rect width="1000" height="300" rx="20" fill="#10231f"/>
+<text class="n" x="60" y="142">Rahul Shaw</text>
+<rect class="u" x="64" y="164" width="92" height="6" rx="3" fill="#f0a63c"/>
+<text class="r r1" x="62" y="218">Full Stack Developer</text>
+<text class="r r2" x="62" y="218">Node.js, React, GraphQL</text>
+<text class="r r3" x="62" y="218">Camera feeds to live alerts</text>
+<path class="l" d="M556 140H924" fill="none"/>
+<circle class="b" cx="556" cy="140" r="38"/><circle class="b b2" cx="678" cy="140" r="38"/><circle class="b b3" cx="800" cy="140" r="38"/><circle class="b b4" cx="922" cy="140" r="38"/>
+<path class="i" d="M539 129h22v22h-22zM561 137l13-7v20l-13-7"/>
+<path class="i" d="M664 128l14 12-14 12M664 128v24M678 140h14"/><g fill="#f3f6f3"><circle cx="664" cy="128" r="4.5"/><circle cx="664" cy="152" r="4.5"/><circle cx="678" cy="140" r="4.5"/><circle cx="693" cy="140" r="4.5"/></g>
+<path class="i" d="M791 129l-11 11 11 11M809 129l11 11-11 11"/>
+<path class="i" d="M907 149h30c-4-4-4-8-4-13a11 11 0 0 0-22 0c0 5 0 9-4 13zM918 155h8"/>
+<text class="t" x="556" y="216">Camera</text><text class="t" x="678" y="216">AI model</text><text class="t" x="800" y="216">API</text><text class="t" x="922" y="216">Alert</text>
+</svg>
